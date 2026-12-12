@@ -96,6 +96,15 @@ figure:has(iframe[src*="quickcheck/"]) div.relative.inline-block {
   height: 580px;
 }
 
+/* The opening animation on the About page (quickcheck/intro-video.html) is a
+   16:9 video, so its frame keeps that shape at every width, plus a 56 px strip
+   under the picture where the player's controls sit (the player page pins the
+   picture to the top), so the controls do not cover the title. */
+figure:has(iframe[src*="quickcheck/intro-video"]) div.relative.inline-block {
+  padding-bottom: calc(56.25% + 56px) !important;
+  height: auto;
+}
+
 /* ---------- Tokens ---------- */
 
 :root {

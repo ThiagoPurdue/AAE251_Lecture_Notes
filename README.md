@@ -24,7 +24,7 @@ https://thiagopurdue.github.io/AAE251_Lecture_Notes/.
 | `notes/_parts/standards/<id>.md` | The box that states a standard at the top of its page. Written by `make_standards.py`; do not edit |
 | `notes/_parts/chapters.md` | The list of chapters and standards on the About page, with any other page `myst.yml` places in a chapter (a page no standard assesses) after its standards. Written by `make_standards.py`; do not edit |
 | `notes/_static/site.css`, `logo.svg`, `favicon.ico` | The site style and marks |
-| `quickcheck/` | Self-contained HTML widgets shown in a page: the quizzes (`quiz-<id>.html`) and the quick checks |
+| `quickcheck/` | Self-contained HTML widgets shown in a page: the quizzes (`quiz-<id>.html`), the quick checks, and the opening animation of the About page (`intro-video.html`, written by hand, with `intro-video.mp4` and `intro-video-poster.png`, which are copies of `Lectures_Spring2027/Intro_Video/` in the course folder; the video has controls, no sound and no autoplay, and the caption on `notes/index.md` is its text description) |
 | `scripts/make_standards.py` | Reads `../_syllabus_build/standards.py` and writes the standard boxes, the chapter list (which also lists a chapter's other pages from `myst.yml`) and `scripts/standards.json` |
 | `scripts/make_figures.py` | Shared figure helpers. Each chapter has its own `make_chapter_N_figures.py` |
 | `scripts/figkit.py` | The figure kit every chapter shares: Arial math, number formatting, the text, arrow and dimension helpers, the layout check that every figure must pass, `save_figure` and the record of printed values (one `Chapter` object per chapter) |
@@ -34,7 +34,7 @@ https://thiagopurdue.github.io/AAE251_Lecture_Notes/.
 | `scripts/make_quizzes.py`, `scripts/quizzes/<id>.json` | The quiz of each standard, built from question data |
 | `scripts/check_pages.py` | Stops on a date, an assignment, a dash, a figure with no alt text or a figure or table with no caption |
 | `scripts/check_links.py` | Stops when an internal link of the built site opens nothing (a page link MyST could not resolve stays a `.md` path) |
-| `scripts/fix_theme_a11y.py` | Post-build fix for two theme labeling issues (WCAG 2.5.3) and the iframe titles of the quizzes (read from `quickcheck/`, whatever the working directory) |
+| `scripts/fix_theme_a11y.py` | Post-build fix for two theme labeling issues (WCAG 2.5.3) and the iframe titles of the quizzes and of the opening animation (read from `quickcheck/`, whatever the working directory) |
 | `scripts/check_accessibility.mjs` | Runs the axe accessibility engine on the built site, in light and dark mode, at 1280 px and at 320 px (where a page that scrolls sideways also fails), and inside every quiz iframe in four states (question, a wrong answer, a right answer, score) |
 | `.github/workflows/deploy.yml` | Checks, builds and publishes the site to GitHub Pages on every push to `main` |
 

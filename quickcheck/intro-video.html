@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening animation of AAE 25100 Introduction to Aerospace Design</title>
+<!-- The player of the opening animation on the About page. Not a quiz: written by hand, not by
+     make_quizzes.py. The video has no sound, does not start by itself and has the browser's own
+     controls. The frame is 56 px taller than the picture (notes/_static/site.css) and the picture
+     is pinned to the top, so the controls sit under the title. Its text description is the caption under the frame, in notes/index.md.
+     The MP4 and the poster are copies of Lectures_Spring2027/Intro_Video/ in the course folder. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #000; }
+  main { height: 100%; }
+  video { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center top; background: #000; }
+  p { margin: 1em; color: #fff; font: 16px/1.5 Arial, Helvetica, sans-serif; }
+  a { color: #CFB991; }
+</style>
+</head>
+<body>
+<main>
+  <video controls playsinline preload="none" poster="intro-video-poster.png"
+         aria-label="Opening animation of the course. 10 seconds, no sound.">
+    <source src="intro-video.mp4" type="video/mp4">
+    <p>Your browser cannot play this video. <a href="intro-video.mp4">Download the animation (MP4).</a></p>
+  </video>
+</main>
+</body>
+</html>

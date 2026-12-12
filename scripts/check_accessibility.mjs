@@ -10,8 +10,10 @@
 //   - 320 px, a phone, which is also what a 1280 px screen shows at 400% zoom
 //     (WCAG 1.4.10 Reflow). At this width the page must not scroll sideways:
 //     a page wider than the window counts as a violation.
-// Every same-origin iframe of a page (the quizzes, quickcheck/*.html) is checked
-// with axe inside the frame, in four states: a question shown; question 1
+// Every same-origin iframe of a page (quickcheck/*.html) is checked with axe inside
+// the frame. A frame that is not a quiz (the video player of the About page) has
+// one state and is checked once. A quiz (quiz-*.html) is checked
+// in four states: a question shown; question 1
 // answered wrongly (the wrong-answer colors, "your answer" and the verdict
 // "Not correct." with the explanation); question 2 answered rightly (the
 // right-answer colors and "Correct."); and the score screen with its review
@@ -44,7 +46,7 @@ const chrome = process.env.CHROME ||
 
 const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css",
   ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png",
-  ".jpg": "image/jpeg", ".ico": "image/x-icon", ".woff2": "font/woff2" };
+  ".jpg": "image/jpeg", ".ico": "image/x-icon", ".woff2": "font/woff2", ".mp4": "video/mp4" };
 
 // On GitHub Pages the site is built with BASE_URL=/<repository>; strip it here.
 const baseUrl = (process.env.BASE_URL || "").replace(/\/$/, "");
@@ -158,6 +160,10 @@ for (const scheme of ["light", "dark"]) {
         if (frame === page.mainFrame() || !frame.url().startsWith(base)) continue;
         const name = path.basename(new URL(frame.url()).pathname);
         const flabel = `${scheme.padEnd(5)}   ${name} in ${p}${tag}`;
+        if (!name.startsWith("quiz-")) {                             // not a quiz: one state
+          total += await audit(frame, flabel.padEnd(36), RULES);
+          continue;
+        }
         total += await audit(frame, `${flabel}, question`.padEnd(36), RULES);
         let state = await step(frame, false);                       // question 1, wrong
         const shows = (sel) => frame.evaluate((sel) => !!document.querySelector(sel), sel);
