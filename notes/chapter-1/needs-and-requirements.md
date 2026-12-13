@@ -3,6 +3,14 @@ title: "1.1 Needs and Requirements"
 short_title: 1.1 Needs and Requirements
 ---
 
+:::{iframe} ../quickcheck/chapter-1-video.html
+:label: chapter-1-video
+:width: 100%
+:enumerated: false
+
+The opening animation of Chapter 1: 10 seconds, no sound. It does not start by itself, so press play. Three equations of the chapter are written one at a time, and each one shrinks to a caption while a drawing appears above it. The temperature equation of a layer of the standard atmosphere gives a graph of temperature against altitude, and a dot climbs the profile at a steady rate. Bernoulli's equation gives a pitot-static tube in a flow, joined to a U-tube manometer whose two columns move apart as the air flows past. The takeoff weight equation of the sizing method gives a mission profile of takeoff, climb, cruise, loiter, and landing, and a small aircraft flies it while a weight bar beside it drops. The chapter title then appears under the three drawings. Notice that the weight bar drops on every segment of the mission, because the aircraft burns fuel on each one.
+:::
+
 :::{include} ../_parts/standards/1.1.md
 :::
 

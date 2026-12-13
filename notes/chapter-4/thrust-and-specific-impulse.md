@@ -3,6 +3,14 @@ title: "4.1 Thrust and Specific Impulse"
 short_title: 4.1 Thrust and Specific Impulse
 ---
 
+:::{iframe} ../quickcheck/chapter-4-video.html
+:label: chapter-4-video
+:width: 100%
+:enumerated: false
+
+The opening animation of Chapter 4: 10 seconds, no sound. It does not start by itself, so press play. Three equations of the chapter are written one at a time, and each one shrinks to a caption while a drawing appears above it. The thrust equation gives a rocket thrust chamber with its combustion chamber, throat, and bell nozzle; the exhaust leaves the nozzle and a thrust arrow grows upward. The rocket equation gives a graph of delta-V against mass ratio, and a marker runs along the curve while the propellant in a tank beside the graph drains. The sum of the stage delta-Vs gives a two-stage rocket that separates: the first stage drops away, and the second stage lights its engine and climbs. The chapter title then appears under the three drawings. Notice that the marker on the graph rises more and more slowly as the mass ratio grows.
+:::
+
 :::{include} ../_parts/standards/4.1.md
 :::
 

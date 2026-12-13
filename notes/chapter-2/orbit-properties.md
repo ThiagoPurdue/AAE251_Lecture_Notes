@@ -3,6 +3,14 @@ title: "2.1 Orbit Properties"
 short_title: 2.1 Orbit Properties
 ---
 
+:::{iframe} ../quickcheck/chapter-2-video.html
+:label: chapter-2-video
+:width: 100%
+:enumerated: false
+
+The opening animation of Chapter 2: 10 seconds, no sound. It does not start by itself, so press play. Three equations of the chapter are written one at a time, and each one shrinks to a caption while a drawing appears above it. The orbit equation gives an ellipse with the planet at one focus, and a spacecraft travels around it, slow far from the planet and fast near it. The total delta-V of a Hohmann transfer gives two circular orbits joined by half an ellipse, with a burn arrow at each end, the first longer than the second. The speed equation of a hyperbola gives a departure hyperbola that leaves a parking orbit and runs out to a dashed circle, the sphere of influence, beside its asymptote. The chapter title then appears under the three drawings. Notice that in all three drawings the spacecraft is fastest where it is closest to the planet.
+:::
+
 :::{include} ../_parts/standards/2.1.md
 :::
 

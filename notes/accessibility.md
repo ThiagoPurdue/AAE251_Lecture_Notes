@@ -13,12 +13,12 @@ These notes are written to meet the Web Content Accessibility Guidelines (WCAG) 
 - Text meets a contrast ratio of at least 4.5:1 against its background. Lines and marks in figures that carry information meet at least 3:1 against white. A light fill that marks a region of a figure is never the only cue: the region is also outlined, patterned, or named.
 - Pages use headings in order, so a screen reader can move through them by section.
 - The site and its quizzes can be used with a keyboard alone. In a quiz, the arrow keys choose an answer and Enter checks it; the verdict and the explanation are placed in a live region, which screen readers read out. On the score screen, each link opens the section it names.
-- The opening animation on the About page has no sound and does not start by itself. Its player has play and pause controls that work with the keyboard, and the caption under it describes everything it shows.
+- The opening animations, one on the About page and one on the first page of each chapter, have no sound and do not start by themselves. Each player has play and pause controls that work with the keyboard, and the caption under it describes everything the animation shows.
 - The site follows the reader's light or dark mode setting. Text can be enlarged to 400%, and pages can be read on a screen 320 pixels wide, without scrolling sideways; wide tables and equations scroll inside their own box. On a small screen, figures take the full width of the text.
 
 ## How the site is checked
 
-- Before it is published, every page is checked with the axe accessibility engine against the WCAG 2.1 A and AA rules, in light and dark mode, at a desktop width and at 320 pixels. At 320 pixels the check also fails a page that scrolls sideways. Each quiz is checked inside its page in four states: a question, a wrong answer with its explanation, a right answer with its explanation, and the score screen. The player of the opening animation is checked inside its page too.
+- Before it is published, every page is checked with the axe accessibility engine against the WCAG 2.1 A and AA rules, in light and dark mode, at a desktop width and at 320 pixels. At 320 pixels the check also fails a page that scrolls sideways. Each quiz is checked inside its page in four states: a question, a wrong answer with its explanation, a right answer with its explanation, and the score screen. The player of each opening animation is checked inside its page too.
 - By hand: every alt text was read beside its figure; the quizzes were worked through with the keyboard alone; pages were checked for reading order as a screen reader presents them; and the contrast of every color in the drawn figures was computed. The pages were looked at in screenshots at a desktop width and at 320 pixels, in light and dark mode, and measured at 200% zoom for sideways scrolling and for equations cut off at the edge.
 
 ## Known limitations

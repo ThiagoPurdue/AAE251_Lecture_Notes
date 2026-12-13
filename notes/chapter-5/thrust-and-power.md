@@ -3,6 +3,14 @@ title: "5.1 Thrust and Power"
 short_title: 5.1 Thrust and Power
 ---
 
+:::{iframe} ../quickcheck/chapter-5-video.html
+:label: chapter-5-video
+:width: 100%
+:enumerated: false
+
+The opening animation of Chapter 5: 10 seconds, no sound. It does not start by itself, so press play. Three equations of the chapter are written one at a time, and each one shrinks to a caption while a drawing appears above it. The thrust required equation gives a curve of thrust required against airspeed, and a marker slides down the curve to its lowest point, where the lift-to-drag ratio is greatest. The range equation of a propeller aircraft gives an airplane that flies above a distance line while its fuel gauge empties, and each equal part of the fuel carries it a little farther than the one before. The rate of climb equation gives the power required curve under the power available line, and a double arrow between them stops where the gap is widest, at the speed of the fastest climb. The chapter title then appears under the three drawings. Notice where the two markers stop: at the lowest thrust required, and at the widest gap between power available and power required.
+:::
+
 :::{include} ../_parts/standards/5.1.md
 :::
 

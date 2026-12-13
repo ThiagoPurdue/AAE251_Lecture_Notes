@@ -3,6 +3,14 @@ title: "3.1 Wind Tunnels"
 short_title: 3.1 Wind Tunnels
 ---
 
+:::{iframe} ../quickcheck/chapter-3-video.html
+:label: chapter-3-video
+:width: 100%
+:enumerated: false
+
+The opening animation of Chapter 3: 10 seconds, no sound. It does not start by itself, so press play. Three equations of the chapter are written one at a time, and each one shrinks to a caption while a drawing appears above it. The continuity equation gives the front of a low-speed wind tunnel, with a settling chamber, a contraction, and a test section that holds an airfoil model. The induced drag coefficient gives an airliner seen from behind, with a vortex that rolls up at each wing tip and a downwash arrow below the wing. The drag polar gives its curve on axes of drag coefficient and lift coefficient, and a marker climbs the curve until the line from the origin just touches it, at the maximum lift-to-drag ratio. The chapter title then appears under the three drawings. Notice that the streaks in the tunnel speed up where the duct narrows.
+:::
+
 :::{include} ../_parts/standards/3.1.md
 :::
 
